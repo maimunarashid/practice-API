@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>post card design with API</title>
+    <style>
+        #post-container{
+            max-width: 1160px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 30px;
+            row-gap: 30px;
+        }
+        .post-card{
+            border: 1px solid rgb(197, 196, 196);
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: .5px .5px .1px .25px gray;
+            height: 100%;
+        }
+        .post-card h2{
+            text-align: center;
+            color: rgb(43, 59, 15);
+        }
+        .post-card p{
+            text-align: justify;
+            color: darkolivegreen;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="postClick()">Click</button>
+<div id="post-container"></div>
+    <script src="postcardapi.js"></script>
+</body>
+</html>
